@@ -8,7 +8,7 @@ The HTML-based interface has been designed to accommodate the needs of users wit
 
 In order to navigate the application's user interface and to activate commands, the following basic keyboard actions can be used (with or without a screen reader):
 
-* "_**tab**" and "**shift+tab**" moves the keyboard focus across the main controls (buttons, links, sliders, etc.). Note that the focused item gets highlighted using a dotted border + glowing surround.
+* "**tab**" and "**shift+tab**" moves the keyboard focus across the main controls (buttons, links, sliders, etc.). Note that the focused item gets highlighted using a dotted border + glowing surround.
 * "**enter**" or "**space**" keystrokes activate buttons and associated commands.
 * "**left**" and "**right**" arrow keys change slider values, and select radio button options.
 * the "**escape**" key closes popup dialogs.
