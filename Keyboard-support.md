@@ -11,7 +11,7 @@ In order to navigate the application's user interface and to activate commands, 
 * pre-defined single-key shortcuts are directly associated with specific commands (see list below).
 * HTML "access keys" identical to the single-key shortcuts are also exposed. This redundant access mechanism is necessary, because some screen readers disable Readium's standard keyboard gestures. Depending on web browsers, operating systems, and whether or not a screen reader is running, accesskeys can be triggered using a combination of "ctrl" and "alt" modifiers. On some system configurations, querying an access key results in the keyboard focus moving to the corresponding button, which then requires an extra keystroke for activation ("enter" or "space" key).
 
-Note that some web browsers disable keyboard interactivity when entering fullscreen mode. It is unclear whether this is intended or not. Also note that web browsers usually implement security measures that require user confirmation before fullscreen activation, thus making the single-key shortcut fail on some platforms (in which case, tab-navigating to the fullscreen button is the recommended alternative method to activate the command).
+Note that some web browsers disable keyboard interactivity when entering fullscreen mode. Also note that web browsers usually implement security measures that require user confirmation before fullscreen activation, thus making the single-key shortcut fail on some platforms (in which case, tab-navigating to the fullscreen button is the recommended alternative method to activate the command).
 
 List of keyboard shortcuts:
 
