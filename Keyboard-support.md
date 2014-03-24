@@ -19,29 +19,23 @@ In order to navigate the application's user interface and to activate commands, 
 
 * Goto to previous page: '**left arrow**' or '**1**'
 * Goto to next page: '**right arrow**' or '**2**'
-
 * Show / hide the TOC sidebar (table of contents): '**t**'
 * Switch to library view: '**b**'
 * Toggle "night theme" mode: '**n**'
 * Hide the toolbar: '**x**'
 * Show the toolbar: '**v**'
 * Enter / leave fullscreen mode: '**h**'
-
 * Open settings dialog: '**o**'
 * Close settings dialog (save and apply options): '**s**'
 * Close settings dialog (ignore options changes): '**c**'
-
 * Audio Media Overlays - play / pause: '**p**' or '**m**'
 * Audio Media Overlays - previous phrase: '**y**'
 * Audio Media Overlays - next phrase: '**u**'
-
 * Audio Media Overlays - show / hide advanced control panel: '**g**'
 * Audio Media Overlays - escape current context: '**r**'
-
 * Audio Media Overlays - increase speech rate: '**l**'
 * Audio Media Overlays - decrease speech rate: '**j**'
 * Audio Media Overlays - reset speech rate: '**k**'
-
 * Audio Media Overlays - increase volume: '**w**'
 * Audio Media Overlays - decrease volume: '**q**'
 * Audio Media Overlays - mute / unmute: '**a**'
