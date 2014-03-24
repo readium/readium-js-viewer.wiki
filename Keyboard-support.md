@@ -40,6 +40,12 @@ In order to navigate the application's user interface and to activate commands, 
 * Audio Media Overlays - decrease audio volume: '**q**'
 * Audio Media Overlays - reset audio volume: '**a**'
 
+# Reading the book content
+
+To reach the frame containing the actual e-book pages, screen reader users can navigate via the TOC sidebar (table of contents): each time a heading link is activated, the keyboard focus is automatically redirected to the content frame. Once there, screen readers should be able to read the document presented within the frame.
+
 # Known caveats
 
-Note that some web browsers disable keyboard interactivity when entering fullscreen mode. Also note that web browsers usually implement security measures that require user confirmation before fullscreen activation, thus making the single-key shortcut fail on some platforms (in which case, tab-navigating to the fullscreen button is the recommended alternative method to activate the command).
+Some web browsers disable keyboard interactivity when entering fullscreen mode. Also note that web browsers usually implement security measures that require user confirmation before fullscreen activation, thus making the single-key shortcut fail on some platforms (in which case, tab-navigating to the fullscreen button is the recommended alternative method to activate the command).
+
+JAWS (unlike other screen readers tested) sometimes gets out of sync with the item that is currently keyboard-focused, particularly when navigating the user interface using fast successions of keyboard commands. Usually, a "tab" + "shift tab" sequence re-syncs JAWS's internal buffer, and the next "enter" or "space" keystroke is then able to activate the correct button. Sometimes also, JAWS repeats the same user interface label despite the keyboard focus moving correctly, like if JAWS's internal buffer was "stuck". When that happens, "alt tab" can be used to switch the application window, or alternatively "ctrl r" / "F5" can be used to reload the page (which usually seems to "cure" JAWS's erroneous state).
