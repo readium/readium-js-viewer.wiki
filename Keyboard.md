@@ -40,6 +40,10 @@ In order to navigate the application's user interface and to activate commands, 
 * Audio Media Overlays - decrease volume: '**q**'
 * Audio Media Overlays - mute / unmute: '**a**'
 
+# Customisation
+
+The "settings dialog" contains a section to configure keyboard shortcuts. Each command has a dedicated text input field, where the keyboard shortcut can be typed-in (e.g. "shift + control + alt + o"). Note that upper and lower case characters are treated equally, and space separators are optional. The '+' signs are a mandatory part of the syntax, to separate keyboard modifiers and the key character. Also note that the last character becomes of the HTML access key (e.g. "shift + control + alt + o" => access key is 'o'). Next to the text input field, there is a button to restore the default keyboard shortcut. There are also buttons above and below the list to reset the entire set of keyboard shortcuts.
+
 # Reading the book content
 
 To reach the frame containing the actual e-book pages, screen reader users can navigate via the TOC sidebar (table of contents): each time a heading link is activated, the keyboard focus is automatically redirected to the content frame. Once there, screen readers should be able to read the document presented within the frame.
