@@ -42,11 +42,19 @@ In order to navigate the application's user interface and to activate commands, 
 
 # Customisation
 
-The "settings dialog" contains a section to configure keyboard shortcuts. Each command has a dedicated text input field, where the keyboard shortcut can be typed-in (e.g. "shift + control + alt + o"). Note that upper and lower case characters are treated equally, and space separators are optional. The '+' signs are a mandatory part of the syntax, to separate keyboard modifiers and the key character. Also note that the last character becomes of the HTML access key (e.g. "shift + control + alt + o" => access key is 'o'). Next to the text input field, there is a button to restore the default keyboard shortcut. There are also buttons above and below the list to reset the entire set of keyboard shortcuts.
+The "settings dialog" contains a section to configure keyboard shortcuts. Each command has a dedicated text input field, where the keyboard shortcut can be typed-in (e.g. "shift + control + alt + o"). Note that upper and lower case characters are treated equally, space separators are optional. The '+' plus signs that separate keyboard modifiers and the key code can be omitted (as they are inserted automatically upon confirmation), but of course whitespace should be used instead to separate fields.
+
+Checks are performed whilst typing and upon confirmation, to avoid duplicated shortcuts and invalid key combinations (visual markers as well as a user interface label denote the two types of errors).
+
+The keyboard shortcuts are normalised automatically using the following syntax: "shift + ctrl + alt + X", where X represents a single key: 0-9, a-z, "up"/"down"/"left"/"right" (arrow keys), "space", "return"/"enter" (note that function keys such as "F8" are not supported, nor are punctuation characters such as "," or "]").
+
+The key character in a keyboard shortcut is significant, as it becomes the HTML access key for the associated command / button (e.g. "shift + control + alt + o" => access key is 'o').
+
+Next to each text input field, there is a button to restore the default keyboard shortcut. There are also buttons above and below the list to reset the entire set of keyboard shortcuts.
 
 For the new configuration to take effect, the browser page must be reloaded (a popup message reminder is displayed when keyboard shortcuts are changed).
 
-Note that no checks are performed to avoid duplicated shortcuts or invalid key combinations. This feature may be introduced in a future version of Readium web reader.
+Final note: due to HTML access keys and screen readers either interfering or conflicting with keyboard interaction, it has not been possible to reliably implement an easier method for entering keyboard shortcuts, such as a special field input to record key presses.
 
 # Reading the book content
 
