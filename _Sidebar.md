@@ -1,2 +1,4 @@
-# Dev
-Development-related documentation
+# Readium JS wiki
+
+* [[End-user documentation|User]]
+* [[Developer documentation|Dev]]
