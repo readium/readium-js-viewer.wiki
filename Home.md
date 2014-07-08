@@ -1,1 +1,1 @@
-Welcome to the readium-viewer-demo1 wiki!
+Please use the sidebar on the right hand side to navigate this wiki --->
