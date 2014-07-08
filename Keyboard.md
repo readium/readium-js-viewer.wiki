@@ -39,6 +39,7 @@ In order to navigate the application's user interface and to activate commands, 
 * Audio Media Overlays - increase volume: '**w**'
 * Audio Media Overlays - decrease volume: '**q**'
 * Audio Media Overlays - mute / unmute: '**a**'
+* Audio background soundtrack - play/stop: '**d**'
 
 # Customisation
 
