@@ -11,6 +11,18 @@ https://github.com/readium/readium-js-viewer/labels/a11y
 
 https://github.com/readium/readium-shared-js/labels/a11y
 
+### v1
+
+https://github.com/readium/readium-js-viewer/issues?q=is%3Aopen+label%3Aa11y+milestone%3Av1
+
+https://github.com/readium/readium-shared-js/issues?q=is%3Aopen+label%3Aa11y+milestone%3Av1
+
+### v1+
+
+https://github.com/readium/readium-js-viewer/issues?q=is%3Aopen+label%3Aa11y+milestone%3Av1%2B
+
+https://github.com/readium/readium-shared-js/issues?q=is%3Aopen+label%3Aa11y+milestone%3Av1%2B
+
 ## EPUB3 Text-To-Speech / Synthetic Speech (PLS SSML, CSS3 Speech)
 (shared document, for developers)
 
