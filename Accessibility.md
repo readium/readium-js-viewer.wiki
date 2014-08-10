@@ -44,3 +44,7 @@ http://www.daisy.org/accessibility-screening-methodology-guidelines-and-checklis
 ## WCAG
 
 http://www.w3.org/TR/WCAG20/
+
+## General "features list"
+
+https://docs.google.com/spreadsheet/ccc?key=0AjaNaBNAB6FjdGhZU0RLVWVDbl9tZU9abzRWd05JNnc
