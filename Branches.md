@@ -1,0 +1,36 @@
+# Features
+* https://github.com/readium/readium-js-viewer/tree/feature/Hackathon_Jan_2014
+* https://github.com/readium/readium-js-viewer/tree/feature/bib
+* https://github.com/readium/readium-js-viewer/tree/feature/bootstrap
+* https://github.com/readium/readium-js-viewer/tree/feature/chromeLoader
+* https://github.com/readium/readium-js-viewer/tree/feature/contentflow
+* https://github.com/readium/readium-js-viewer/tree/feature/epubReadingSystem_versionInfo
+* https://github.com/readium/readium-js-viewer/tree/feature/firefox-addon
+* https://github.com/readium/readium-js-viewer/tree/feature/gestures_cleanup
+* https://github.com/readium/readium-js-viewer/tree/feature/keyboard
+* https://github.com/readium/readium-js-viewer/tree/feature/mathjax
+* https://github.com/readium/readium-js-viewer/tree/feature/mo_refactor
+* https://github.com/readium/readium-js-viewer/tree/feature/mo_scroll
+* https://github.com/readium/readium-js-viewer/tree/feature/prev-next-button-visibility-lars
+* https://github.com/readium/readium-js-viewer/tree/feature/prevNextPage
+* https://github.com/readium/readium-js-viewer/tree/feature/resource-cache-invalidation
+* https://github.com/readium/readium-js-viewer/tree/feature/security_injection
+* https://github.com/readium/readium-js-viewer/tree/feature/tooltips
+* https://github.com/readium/readium-js-viewer/tree/feature/version
+* https://github.com/readium/readium-js-viewer/tree/feature/web-annotations
+
+# GitFlow basics
+* https://github.com/readium/readium-js-viewer/tree/develop
+* https://github.com/readium/readium-js-viewer/tree/master
+
+# Website
+* https://github.com/readium/readium-js-viewer/tree/gh-pages ( http://readium.github.io/readium-js-viewer )
+
+# Tagged releases
+* https://github.com/readium/readium-js-viewer/tree/Release-0.10
+* https://github.com/readium/readium-js-viewer/tree/release/0.10
+* https://github.com/readium/readium-js-viewer/tree/release/0.11
+* https://github.com/readium/readium-js-viewer/tree/release/0.12
+* https://github.com/readium/readium-js-viewer/tree/release/0.13
+* https://github.com/readium/readium-js-viewer/tree/release/0.14
+* https://github.com/readium/readium-js-viewer/tree/release/0.15
