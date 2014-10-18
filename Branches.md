@@ -4,8 +4,8 @@
 
 * https://github.com/readium/readium-js-viewer/tree/feature/bib
 
-* https://github.com/readium/readium-js-viewer/tree/feature/bootstrap
-**_Update Bootstrap library from 3.0.3 to 3.2.0_**
+* https://github.com/readium/readium-js-viewer/tree/feature/bootstrap  
+_Update Bootstrap library from 3.0.3 to 3.2.0_  
 Corresponding Pull Request: https://github.com/readium/readium-js-viewer/pull/183
 
 
