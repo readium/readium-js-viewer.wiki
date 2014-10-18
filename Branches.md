@@ -46,7 +46,7 @@ _??_
 # Website
 * https://github.com/readium/readium-js-viewer/tree/gh-pages  
 Link: http://readium.github.io/readium-js-viewer  
-**STATUS**: obsolete? TODO: delete, or keep up to date
+**STATUS**: obsolete? TODO: delete, or keep up to date, or replace with latest cloud reader build
 
 # Tagged releases
 * https://github.com/readium/readium-js-viewer/tree/Release-0.10
