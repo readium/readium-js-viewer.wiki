@@ -29,14 +29,14 @@ _??_
 _??_  
 **STATUS**: delete?
 
-# GitFlow basics
-* https://github.com/readium/readium-js-viewer/tree/develop
-* https://github.com/readium/readium-js-viewer/tree/master
-
 # Website
 * https://github.com/readium/readium-js-viewer/tree/gh-pages  
 Link: http://readium.github.io/readium-js-viewer  
 **STATUS**: obsolete? TODO: delete, or keep up to date, or replace with latest cloud reader build
+
+# GitFlow basics
+* https://github.com/readium/readium-js-viewer/tree/develop
+* https://github.com/readium/readium-js-viewer/tree/master
 
 # Tagged releases
 * https://github.com/readium/readium-js-viewer/tree/Release-0.10
