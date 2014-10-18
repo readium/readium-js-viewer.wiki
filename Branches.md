@@ -1,14 +1,20 @@
+https://github.com/readium/readium-js-viewer/branches/all
+
 # Features
-
-* https://github.com/readium/readium-js-viewer/tree/feature/Hackathon_Jan_2014
-
-* https://github.com/readium/readium-js-viewer/tree/feature/bib
 
 * https://github.com/readium/readium-js-viewer/tree/feature/bootstrap  
 _Update Bootstrap library from 3.0.3 to 3.2.0_  
-Pull Request: https://github.com/readium/readium-js-viewer/pull/183
+Pull Request: https://github.com/readium/readium-js-viewer/pull/183  
+**TODO**: pending review + merge
 
-* https://github.com/readium/readium-js-viewer/tree/feature/chromeLoader
+* https://github.com/readium/readium-js-viewer/tree/feature/Hackathon_Jan_2014
+_??_  
+**TODO**: delete?
+
+* https://github.com/readium/readium-js-viewer/tree/feature/bib
+_??_  
+**TODO**: delete?
+
 * https://github.com/readium/readium-js-viewer/tree/feature/contentflow
 * https://github.com/readium/readium-js-viewer/tree/feature/epubReadingSystem_versionInfo
 * https://github.com/readium/readium-js-viewer/tree/feature/firefox-addon
