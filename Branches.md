@@ -17,17 +17,17 @@ _??_
 * https://github.com/readium/readium-js-viewer/tree/feature/bootstrap  
 _Update Bootstrap library from 3.0.3 to 3.2.0_  
 Pull Request: https://github.com/readium/readium-js-viewer/pull/183  
-**STATUS**: pending review + merge
+**STATUS**: pending review + merge (low priority)
 
 * https://github.com/readium/readium-js-viewer/tree/feature/firefox-addon  
 _Firefox addon based on existing Chrome extension HTML5 Filesystem backend (via IndexedDB polyfill)_  
 Pull Request: N/A  
-**STATUS**: to preserve as experiment for now, may or may not be superseded by implementation that does not depend on HTML5 Filesystem (native Firefox AddonSDK / XPCOM FS)
+**STATUS**: to preserve as experiment for now, may or may not be superseded by implementation that does not depend on HTML5 Filesystem (instead: native Firefox AddonSDK / XPCOM FS)
 
 * https://github.com/readium/readium-js-viewer/tree/feature/prevNextPage  
 _Experimental "sub-pagination" feature (designed and coded as part of the Comics Hackathon in Paris)_  
 Pull Request: N/A  
-**STATUS**: to keep for now
+**STATUS**: to keep for now (might move outside of Readium space).
 
 # Website
 
