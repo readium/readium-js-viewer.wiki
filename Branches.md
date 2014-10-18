@@ -2,6 +2,18 @@ https://github.com/readium/readium-js-viewer/branches/all
 
 # Features
 
+* https://github.com/readium/readium-js-viewer/tree/feature/Hackathon_Jan_2014  
+_??_  
+**STATUS**: delete?
+
+* https://github.com/readium/readium-js-viewer/tree/feature/bib  
+_??_  
+**STATUS**: delete?
+
+* https://github.com/readium/readium-js-viewer/tree/feature/contentflow  
+_??_  
+**STATUS**: delete?
+
 * https://github.com/readium/readium-js-viewer/tree/feature/bootstrap  
 _Update Bootstrap library from 3.0.3 to 3.2.0_  
 Pull Request: https://github.com/readium/readium-js-viewer/pull/183  
@@ -17,28 +29,14 @@ _Experimental "sub-pagination" feature (designed and coded as part of the Comics
 Pull Request: N/A  
 **STATUS**: to keep for now
 
-* https://github.com/readium/readium-js-viewer/tree/feature/Hackathon_Jan_2014  
-_??_  
-**STATUS**: delete?
-
-* https://github.com/readium/readium-js-viewer/tree/feature/bib  
-_??_  
-**STATUS**: delete?
-
-* https://github.com/readium/readium-js-viewer/tree/feature/contentflow  
-_??_  
-**STATUS**: delete?
-
 # Website
-* https://github.com/readium/readium-js-viewer/tree/gh-pages  
-Link: http://readium.github.io/readium-js-viewer  
-**STATUS**: obsolete? TODO: delete, or keep up to date, or replace with latest cloud reader build
 
-# GitFlow basics
-* https://github.com/readium/readium-js-viewer/tree/develop
-* https://github.com/readium/readium-js-viewer/tree/master
+* https://github.com/readium/readium-js-viewer/tree/gh-pages  
+Public-facing page: http://readium.github.io/readium-js-viewer  
+**STATUS**: obsolete? **TODO**: delete, or keep up to date, or replace with latest cloud reader build
 
 # Tagged releases
+
 * https://github.com/readium/readium-js-viewer/tree/Release-0.10
 * https://github.com/readium/readium-js-viewer/tree/release/0.10
 * https://github.com/readium/readium-js-viewer/tree/release/0.11
@@ -46,3 +44,7 @@ Link: http://readium.github.io/readium-js-viewer
 * https://github.com/readium/readium-js-viewer/tree/release/0.13
 * https://github.com/readium/readium-js-viewer/tree/release/0.14
 * https://github.com/readium/readium-js-viewer/tree/release/0.15
+
+# Develop and Master
+* https://github.com/readium/readium-js-viewer/tree/develop
+* https://github.com/readium/readium-js-viewer/tree/master
