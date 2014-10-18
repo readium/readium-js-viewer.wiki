@@ -29,16 +29,6 @@ _??_
 _??_  
 **STATUS**: delete?
 
-* https://github.com/readium/readium-js-viewer/tree/feature/gestures_cleanup
-* https://github.com/readium/readium-js-viewer/tree/feature/keyboard
-* https://github.com/readium/readium-js-viewer/tree/feature/mo_refactor
-* https://github.com/readium/readium-js-viewer/tree/feature/mo_scroll
-* https://github.com/readium/readium-js-viewer/tree/feature/resource-cache-invalidation
-* https://github.com/readium/readium-js-viewer/tree/feature/security_injection
-* https://github.com/readium/readium-js-viewer/tree/feature/tooltips
-* https://github.com/readium/readium-js-viewer/tree/feature/version
-* https://github.com/readium/readium-js-viewer/tree/feature/web-annotations
-
 # GitFlow basics
 * https://github.com/readium/readium-js-viewer/tree/develop
 * https://github.com/readium/readium-js-viewer/tree/master
