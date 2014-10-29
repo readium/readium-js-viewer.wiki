@@ -22,7 +22,8 @@ Pull Request: https://github.com/readium/readium-js-viewer/pull/183
 * https://github.com/readium/readium-js-viewer/tree/feature/firefox-addon  
 _Firefox addon based on existing Chrome extension HTML5 Filesystem backend (via IndexedDB polyfill)_  
 Pull Request: N/A  
-**STATUS**: to preserve as experiment for now, may or may not be superseded by implementation that does not depend on HTML5 Filesystem (instead: native Firefox AddonSDK / XPCOM FS)
+**STATUS**: to preserve as experiment for now, may or may not be superseded by implementation that does not depend on HTML5 Filesystem (instead: native Firefox AddonSDK / XPCOM FS)  
+Also see: https://github.com/joemerante/readium-js-viewer-firefox
 
 * https://github.com/readium/readium-js-viewer/tree/feature/prevNextPage  
 _Experimental "sub-pagination" feature (designed and coded as part of the Comics Hackathon in Paris)_  
