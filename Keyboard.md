@@ -41,6 +41,8 @@ In order to navigate the application's user interface and to activate commands, 
 * Audio Media Overlays - mute / unmute: '**a**'
 * Audio background soundtrack - play/stop: '**d**'
 
+( Developers, see https://github.com/readium/readium-js-viewer/blob/develop/lib/Keyboard.js#L436 )
+
 # Customisation
 
 The "settings dialog" contains a section to configure keyboard shortcuts. Each command has a dedicated text input field, where the keyboard shortcut can be typed-in (e.g. "shift + control + alt + o"). Note that upper and lower case characters are treated equally, space separators are optional. The '+' plus signs that separate keyboard modifiers and the key code can be omitted (as they are inserted automatically upon confirmation), but of course whitespace should be used instead to separate fields.
