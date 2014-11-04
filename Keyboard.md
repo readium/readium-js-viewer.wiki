@@ -28,7 +28,7 @@ In order to navigate the application's user interface and to activate commands, 
 * Open settings dialog: '**o**'
 * Close settings dialog (save and apply options): '**s**'
 * Close settings dialog (ignore options changes): '**c**'
-* Audio Media Overlays - play / pause: '**p**' or '**m**'
+* Audio Media Overlays - play / pause: '**m**'
 * Audio Media Overlays - previous phrase: '**y**'
 * Audio Media Overlays - next phrase: '**u**'
 * Audio Media Overlays - show / hide advanced control panel: '**g**'
