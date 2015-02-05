@@ -2,6 +2,11 @@ https://github.com/readium/readium-js-viewer/branches/all
 
 # Features
 
+* https://github.com/readium/readium-js-viewer/tree/feature/touchSwipe  
+_touch gesture previous/next page: iOS, Windows8 -specific techniques to prevent overscroll bounce, browser swipe-navigation + updated Hammer.js to new API_  
+Pull Request: N/A
+**STATUS**: multi-browser testing in progress (low priority)
+
 * https://github.com/readium/readium-js-viewer/tree/feature/Hackathon_Jan_2014  
 _??_  
 **STATUS**: delete?
@@ -13,11 +18,6 @@ _??_
 * https://github.com/readium/readium-js-viewer/tree/feature/contentflow  
 _??_  
 **STATUS**: delete?
-
-* https://github.com/readium/readium-js-viewer/tree/feature/bootstrap  
-_Update Bootstrap library from 3.0.3 to 3.2.0_  
-Pull Request: https://github.com/readium/readium-js-viewer/pull/183  
-**STATUS**: pending review + merge (low priority)
 
 * https://github.com/readium/readium-js-viewer/tree/feature/firefox-addon  
 _Firefox addon based on existing Chrome extension HTML5 Filesystem backend (via IndexedDB polyfill)_  
