@@ -2,6 +2,10 @@ https://github.com/readium/readium-js-viewer/branches/all
 
 # Features
 
+* https://github.com/readium/readium-js/tree/feature/epub3MultipleRenditions  
+_EPUB3 Multiple Renditions (http://www.idpf.org/epub/renditions/multiple/)_  
+**STATUS**: ongoing (Daniel)
+
 * https://github.com/readium/readium-js-viewer/tree/feature/touchSwipe  
 _touch gesture previous/next page: iOS, Windows8 -specific techniques to prevent overscroll bounce, browser swipe-navigation + updated Hammer.js to new API_  
 Pull Request: N/A  
