@@ -2,7 +2,19 @@ https://github.com/readium/readium-js-viewer/branches/all
 
 # Features
 
-* https://github.com/readium/readium-js/tree/feature/epub3MultipleRenditions  
+* https://github.com/readium/readium-js-viewer/tree/feature/cssRule-selectorText-IE  
+_Pull Request: https://github.com/readium/readium-js-viewer/pull/287_  
+**STATUS**: pending (Daniel)
+
+* https://github.com/readium/readium-js-viewer/tree/feature/libraryBookDetailsIE  
+_Pull Request: https://github.com/readium/readium-js-viewer/pull/285_  
+**STATUS**: pending (Daniel)
+
+* https://github.com/readium/readium-js-viewer/tree/feature/ApacheCordova  
+_Apache Cordova (PhoneGap, embedded WebView) wrapper build for cloudReader (tested in Windows8 Universal Metro App)_  
+**STATUS**: ongoing (Daniel)
+
+* https://github.com/readium/readium-js-viewer/tree/feature/epub3MultipleRenditions  
 _EPUB3 Multiple Renditions (http://www.idpf.org/epub/renditions/multiple/)_  
 **STATUS**: ongoing (Daniel)
 
