@@ -1,4 +1,4 @@
-# Release Notes
+# Readium (JS) release Notes
 (Chrome extension / cloud reader)
 
 ## 0.17
