@@ -1,13 +1,13 @@
 # Release Notes
-## Chrome extension / cloud reader)
+(Chrome extension / cloud reader)
 
-### 0.17
+## 0.17
 
 **_TODO_**
 
 See: https://docs.google.com/document/d/1SP1zH8_dX_8FhHJv0pPkICRLZc7MwBs4S_KftBK9iKQ/
 
-### 0.15
+## 0.15
 
 Copy-paste from Chrome Web Store:
 https://chrome.google.com/webstore/detail/readium/fepbnnnkkadjhjahcafoaglimekefifl
