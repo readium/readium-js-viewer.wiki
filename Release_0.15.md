@@ -15,15 +15,7 @@ https://chrome.google.com/webstore/detail/readium/fepbnnnkkadjhjahcafoaglimekefi
 
 [readium-shared-js@e3d096dabe6d6ea188c9af97fc28fc7c410982b2](https://github.com/readium/readium-shared-js/tree/e3d096dabe6d6ea188c9af97fc28fc7c410982b2)
 
-## readium-js-viewer
-
-### (branch) release/0.15
-https://github.com/readium/readium-js-viewer/commits/release/0.15
-
-### (tag) Release-0.15
-https://github.com/readium/readium-js-viewer/commits/Release-0.15
-
-Note: Chrome-specific version in **manifest.json** is out of date! (2.14.2)
+Note: somehow, the Chrome-specific version in **manifest.json** is out of date! (2.14.2)
 
 https://github.com/readium/readium-js-viewer/blob/Release-0.15/chrome-app/manifest.json#L5
 
@@ -34,6 +26,29 @@ https://github.com/readium/readium-js-viewer/blob/release/0.15/chrome-app/manife
 https://github.com/readium/readium-js-viewer/blob/Release-0.15/package.json#L3
 
 https://github.com/readium/readium-js-viewer/blob/release/0.15/package.json#L3
+
+## readium-js-viewer
+
+### (branch) release/0.15
+https://github.com/readium/readium-js-viewer/commits/release/0.15
+
+### (tag) Release-0.15
+https://github.com/readium/readium-js-viewer/commits/Release-0.15
+
+### Compare with previous release
+
+#### Commit history, code diff
+
+Branch:
+https://github.com/readium/readium-js-viewer/compare/release/0.14...release/0.15
+
+Tag:
+https://github.com/readium/readium-js-viewer/compare/Release-0.14...Release-0.15
+
+#### Closed issues and pull requests
+
+(after 2014-09-10)
+https://github.com/readium/readium-js-viewer/issues?q=closed%3A%3E2014-09-10
 
 ## readium-js
 
