@@ -85,4 +85,4 @@ Branch:
 https://github.com/readium/readium-shared-js/compare/release/0.14...release/0.15
 
 Tag:
-https://github.com/readium/readium-shared-js/compare/Release-0.14...Release-0.15
+https://github.com/readium/readium-shared-js/compare/Release-0.14...0.15
