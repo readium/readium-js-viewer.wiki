@@ -9,6 +9,8 @@ See: https://docs.google.com/document/d/1SP1zH8_dX_8FhHJv0pPkICRLZc7MwBs4S_KftBK
 
 ## 0.15
 
+Details: https://github.com/readium/readium-js-viewer/wiki/Release_0.15
+
 Copy-paste from Chrome Web Store:
 https://chrome.google.com/webstore/detail/readium/fepbnnnkkadjhjahcafoaglimekefifl
 
