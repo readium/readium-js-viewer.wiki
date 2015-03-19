@@ -11,6 +11,10 @@ https://github.com/readium/readium-js-viewer/commits/release/0.15
 ### (tag) Release-0.15
 https://github.com/readium/readium-js-viewer/commits/Release-0.15
 
+Note: Chrome-specific version is out of date!
+
+https://github.com/readium/readium-js-viewer/blob/Release-0.15/chrome-app/manifest.json#L5
+https://github.com/readium/readium-js-viewer/blob/release/0.15/chrome-app/manifest.json#L5
 
 ## readium-js
 
