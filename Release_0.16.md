@@ -1,0 +1,1 @@
+Skipped, see timeline at https://github.com/readium/readium-js-viewer/wiki/ReleaseNotes
