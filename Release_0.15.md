@@ -1,7 +1,19 @@
 # Readium (JS) release 0.15
 (Chrome extension / cloud reader)
 
-See shared Google Doc: https://docs.google.com/document/d/1SP1zH8_dX_8FhHJv0pPkICRLZc7MwBs4S_KftBK9iKQ/
+### Chrome Web Store
+
+https://chrome.google.com/webstore/detail/readium/fepbnnnkkadjhjahcafoaglimekefifl
+
+"about" info:
+
+**2.15.2**
+
+[readium-js-viewer@15c884ba2e995091dd5abe2285256933349d651e](https://github.com/readium/readium-js-viewer/tree/15c884ba2e995091dd5abe2285256933349d651e)
+
+[readium-js@0bd9ab3a596831c52145fbae852962648caf4fb7](https://github.com/readium/readium-js/tree/0bd9ab3a596831c52145fbae852962648caf4fb7)
+
+[readium-shared-js@e3d096dabe6d6ea188c9af97fc28fc7c410982b2](https://github.com/readium/readium-shared-js/tree/e3d096dabe6d6ea188c9af97fc28fc7c410982b2)
 
 ## readium-js-viewer
 
@@ -45,4 +57,3 @@ https://github.com/readium/readium-shared-js/commits/release/0.15
 
 ### (tag) 0.15
 https://github.com/readium/readium-shared-js/commits/0.15
-
