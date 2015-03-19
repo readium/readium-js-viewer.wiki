@@ -17,7 +17,7 @@ https://github.com/readium/readium-js-viewer/blob/Release-0.15/chrome-app/manife
 
 https://github.com/readium/readium-js-viewer/blob/release/0.15/chrome-app/manifest.json#L5
 
-...but **package.json** contains the correct generic version number:
+...but **package.json** contains the correct generic version number (0.15.2):
 
 https://github.com/readium/readium-js-viewer/blob/Release-0.15/package.json#L3
 
