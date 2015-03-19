@@ -17,9 +17,13 @@ Chrome-specific version in **manifest.json** (2.17.0):
 
 https://github.com/readium/readium-js-viewer/blob/release/0.17/chrome-app/manifest.json#L5
 
+https://github.com/readium/readium-js-viewer/blob/Release-0.17/chrome-app/manifest.json#L5
+
 Generic version in **package.json** (0.17.0):
 
 https://github.com/readium/readium-js-viewer/blob/release/0.17/package.json#L3
+
+https://github.com/readium/readium-js-viewer/blob/Release-0.17/package.json#L3
 
 ## readium-js-viewer
 
@@ -41,8 +45,8 @@ https://github.com/readium/readium-js-viewer/compare/Release-0.15...Release-0.17
 
 #### Closed issues and pull requests
 
-(after 2014-09-10)
-https://github.com/readium/readium-js-viewer/issues?q=closed%3A%3E2014-09-10
+(between dates 2014-09-10 ... 2015-03-20)
+https://github.com/readium/readium-js-viewer/issues?q=closed%3A2014-09-10..2015-03-20
 
 ## readium-js
 
@@ -59,13 +63,13 @@ https://github.com/readium/readium-js/commits/Release-0.17
 Branch:
 https://github.com/readium/readium-js/compare/release/0.15...release/0.17
 
-Tag: 0.14 is MISSING
+Tag:
+https://github.com/readium/readium-js/compare/Release-0.15...Release-0.17
 
 #### Closed issues and pull requests
 
-(after 2014-08-10)
-https://github.com/readium/readium-js/issues?q=closed%3A%3E2014-08-10
-
+(between dates 2014-08-10 ... 2015-03-20)
+https://github.com/readium/readium-js/issues?q=closed%3A2014-08-10..2015-03-20
 
 ## readium-shared-js
 
@@ -74,3 +78,18 @@ https://github.com/readium/readium-shared-js/commits/release/0.15
 
 ### (tag) 0.15
 https://github.com/readium/readium-shared-js/commits/0.15
+
+### Compare with previous release
+
+#### Commit history, code diff
+
+Branch:
+https://github.com/readium/readium-shared-js/compare/release/0.15...release/0.17
+
+Tag:
+https://github.com/readium/readium-shared-js/compare/Release-0.15...Release-0.17
+
+#### Closed issues and pull requests
+
+(between dates 2014-08-10 ... 2015-03-20)
+https://github.com/readium/readium-shared-js/issues?q=closed%3A2014-08-10..2015-03-20
