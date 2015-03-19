@@ -76,3 +76,13 @@ https://github.com/readium/readium-shared-js/commits/release/0.15
 
 ### (tag) 0.15
 https://github.com/readium/readium-shared-js/commits/0.15
+
+### Compare with previous release
+
+#### Commit history, code diff
+
+Branch:
+https://github.com/readium/readium-shared-js/compare/release/0.14...release/0.15
+
+Tag:
+https://github.com/readium/readium-shared-js/compare/Release-0.14...Release-0.15
