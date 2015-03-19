@@ -32,6 +32,12 @@ https://github.com/readium/readium-js/commits/release/0.15
 https://github.com/readium/readium-js/commits/0.15
 
 
+Note: **package.json** contains an incorrect version number (0.1.0):
+
+https://github.com/readium/readium-js/blob/release/0.15/package.json#L5
+
+https://github.com/readium/readium-js/blob/0.15/package.json#L5
+
 ## readium-shared-js
 
 ### (branch) release/0.15
