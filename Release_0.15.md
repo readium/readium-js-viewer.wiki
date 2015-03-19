@@ -45,11 +45,6 @@ https://github.com/readium/readium-js-viewer/compare/release/0.14...release/0.15
 Tag:
 https://github.com/readium/readium-js-viewer/compare/Release-0.14...Release-0.15
 
-#### Closed issues and pull requests
-
-(after 2014-09-10)
-https://github.com/readium/readium-js-viewer/issues?q=closed%3A%3E2014-09-10
-
 ## readium-js
 
 ### (branch) release/0.15
@@ -66,11 +61,6 @@ Branch:
 https://github.com/readium/readium-js/compare/release/0.14...release/0.15
 
 Tag: 0.14 is MISSING
-
-#### Closed issues and pull requests
-
-(after 2014-08-10)
-https://github.com/readium/readium-js/issues?q=closed%3A%3E2014-08-10
 
 
 Note: **package.json** contains an incorrect version number (0.1.0):
