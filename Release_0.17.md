@@ -73,11 +73,11 @@ https://github.com/readium/readium-js/issues?q=closed%3A2014-08-10..2015-03-20
 
 ## readium-shared-js
 
-### (branch) release/0.15
-https://github.com/readium/readium-shared-js/commits/release/0.15
+### (branch) release/0.17
+https://github.com/readium/readium-shared-js/commits/release/0.17
 
-### (tag) 0.15
-https://github.com/readium/readium-shared-js/commits/0.15
+### (tag) Release-0.17
+https://github.com/readium/readium-shared-js/commits/0.17
 
 ### Compare with previous release
 
