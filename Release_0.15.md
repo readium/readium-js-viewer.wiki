@@ -58,6 +58,21 @@ https://github.com/readium/readium-js/commits/release/0.15
 ### (tag) 0.15
 https://github.com/readium/readium-js/commits/0.15
 
+### Compare with previous release
+
+#### Commit history, code diff
+
+Branch:
+https://github.com/readium/readium-js/compare/release/0.14...release/0.15
+
+Tag:
+https://github.com/readium/readium-js/compare/0.14...Release-0.15
+
+#### Closed issues and pull requests
+
+(after 2014-08-10)
+https://github.com/readium/readium-js/issues?q=closed%3A%3E2014-08-10
+
 
 Note: **package.json** contains an incorrect version number (0.1.0):
 
