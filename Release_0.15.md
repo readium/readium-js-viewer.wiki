@@ -65,8 +65,7 @@ https://github.com/readium/readium-js/commits/0.15
 Branch:
 https://github.com/readium/readium-js/compare/release/0.14...release/0.15
 
-Tag:
-https://github.com/readium/readium-js/compare/0.14...Release-0.15
+Tag: 0.14 is MISSING
 
 #### Closed issues and pull requests
 
