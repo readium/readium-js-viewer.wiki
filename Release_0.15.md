@@ -11,13 +11,13 @@ https://github.com/readium/readium-js-viewer/commits/release/0.15
 ### (tag) Release-0.15
 https://github.com/readium/readium-js-viewer/commits/Release-0.15
 
-Note: Chrome-specific version is out of date! (manifest.json)
+Note: Chrome-specific version in **manifest.json** is out of date! (2.14.2)
 
 https://github.com/readium/readium-js-viewer/blob/Release-0.15/chrome-app/manifest.json#L5
 
 https://github.com/readium/readium-js-viewer/blob/release/0.15/chrome-app/manifest.json#L5
 
-...but package.json contains the correct generic version number:
+...but **package.json** contains the correct generic version number:
 
 https://github.com/readium/readium-js-viewer/blob/Release-0.15/package.json#L3
 
