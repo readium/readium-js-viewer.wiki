@@ -3,9 +3,9 @@
 
 ## 0.17
 
-**_TODO_**
+Details: https://github.com/readium/readium-js-viewer/wiki/Release_0.17
 
-See: https://docs.google.com/document/d/1SP1zH8_dX_8FhHJv0pPkICRLZc7MwBs4S_KftBK9iKQ/
+**_TODO_**
 
 ## 0.16
 
