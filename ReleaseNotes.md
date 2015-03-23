@@ -7,7 +7,7 @@
 
 This release, 0.17, is a new release that is primarily bug fixes for the Android SDK and the Chrome Extension with a number of minor fixes elsewhere.   
 
-_Note:_ The previous release, 0.16, was released as “1.0”. This was in many ways simply window-dressing, representing Readium’s declaration that the SDK and associated Launchers were now EPUB 3.0 compliant and ready for prime-time.  However, it was clear that the Android code in the SDK wasn’t quite complete, so it became the focus of this release.  Further, with this release, we have returned to labeling the release by the “sprint” or phase of the work, in this case the 17th sprint of Readium.  Similarly, the Readium Chrome Extension (expected to reach the Chrome Store in early April 2015 to coincide with the release of Chrome 42.0) will be labeled 2.17.x.
+_Note:_ The previous release, 0.16, was released as “1.0”. This label of "1.0" was in many ways simply window-dressing, representing Readium’s declaration that the SDK and associated Launchers were now EPUB 3.0 compliant and ready for prime-time.  However, it was clear that the Android code in the SDK wasn’t quite complete, so it became the focus of this release.  Further, with this release, we have returned to labeling the release by the “sprint” or phase of the work, in this case the 17th sprint of Readium.  Similarly, the Readium Chrome Extension (expected to reach the Chrome Store in early April 2015 to coincide with the release of Chrome 42.0) will be labeled 2.17.x.
 
 Note:  Numbers below refer to issues and/or pull request. Links will take you to the issue or PR.
 
