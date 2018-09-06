@@ -36,7 +36,7 @@ Depending on how quickly we can generate the communication and validate the app,
 The release of 0.31 is now scheduled for 20 September.  All of the work is done, we are just testing. One new feature is that every time the library view is refreshed the app puts up a model dialog that states:
  
 “_As Google has deprecated Chrome apps, this app is longer actively supported, and will no longer be 
-updated after the 0.31, October 01, 2018 release.  A list of other apps that are powered by Readium
+updated after the September 2018 release (0.31).  A list of other apps that are powered by Readium
  can be found at [Readium.org]( https://readium.org/about/applications.html/)_"  
 
 ### New Repos
